@@ -1,6 +1,6 @@
 cask "strongroom" do
-  version "2.1.0"
-  sha256 "3602a3ffdff616fb3f5f6daa9e83f89b84917798f136b18dda91864e8dcd22a0"
+  version "2.2.0"
+  sha256 "ef8eab8eb1012f616c5d0162be39c27eb55d219f115d8646e9c613184b3479d1"
 
   url "https://github.com/IstvanCsVarga/strongroom/releases/download/v#{version}/Strongroom-#{version}.dmg"
   name "Strongroom"
